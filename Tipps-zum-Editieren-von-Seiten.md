@@ -4,3 +4,14 @@ Jekyll bzw. Liquid läuft gegen ein US(?)-Locale und somit sind Datumswerte mit 
 
 Beispiel:
 `{% include date_ger.html date=post.date %}` Hier wird der Datumswert eines Post-Eintrags übergeben. **Hinweis:** Die eingebundene Datei erwartet das Parameter _date_.
+
+## Location am Post definieren
+Es ist möglich, Locations, die wir voraussichtlich nur einmal erwähnen, aber trotzdem detailliert beschreiben möchten, im Post selber zu definieren.
+
+    location:
+        name: Hotel Dormero Hannover
+        street: Hildesheimer Str. 34
+        city: 30169 Hannover
+        url: https://www.dormero.de/hotel-hannover/
+
+Die Möglichkeiten, `location` mit einem key aus der _\_config.yml_ zu versehen oder nur einen String zu hinterlegen, sind weiterhin gegeben.
