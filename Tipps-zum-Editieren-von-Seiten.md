@@ -15,3 +15,6 @@ Es ist möglich, Locations, die wir voraussichtlich nur einmal erwähnen, aber t
         url: https://www.dormero.de/hotel-hannover/
 
 Die Möglichkeiten, `location` mit einem key aus der _\_config.yml_ zu versehen oder nur einen String zu hinterlegen, sind weiterhin gegeben.
+
+## HackTalk Events
+Die HackTalks sind als Layout vordefiniert, d.h. es muss `layout: hacktalk` in den Postoptionen angegeben werden. Zusätzlich werden die Felder `xing_link:` für den Anmeldungslink und `city` (_bs_ oder _wob_) respektiert. Wird das `city` Feld nicht gepflegt oder es steht **nicht** wob drin, so wird standardmäßig das BS Logo herangezogen.
