@@ -3,7 +3,7 @@ Falls es nicht das heutige Datum sein soll, kann dem Script auch noch ein Parame
 
 **Hinweis: Der Script muss im Verzeichnis __newsletter/_ ausgeführt werden, da er sich relativ in den __posts/_ Ordner hangelt**
 
-**Nochn Hinweis: die `newsletter.txt` muss ebenfalls in dem `__newsletter/_` Verzeichnis ausgeführt werden.
+**Nochn Hinweis: die `newsletter.txt` muss ebenfalls in dem `__newsletter/_` Verzeichnis abgelegt werden.**
 
 ### tl;dr;
 `./convert_newsletter.rb <dd.mm.YYYY>`
